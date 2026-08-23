@@ -44,13 +44,13 @@ Flujo de datos: JSON → Modelo → Controlador → Vista → Usuario
 Funcionalidades
 
 	•	Listado de destinos turísticos (Ruta de las Flores, Puerto de La Libertad, Volcán de Santa Ana, Lago de Coatepeque, Tour por el Centro Histórico de San Salvador)
-    ![Listado]Capturas/Listado.png
+    ![Listado](Capturas/Listado.png)
 	•	Detalle de cada lugar (título, departamento, categoría, precio, descripción)
-    ![Detalle]Capturas/detalle.png
+    ![Detalle](Capturas/detalle.png)
 	•	Formulario de contacto para solicitar más información
-    ![Formulario]Capturas/formulario.png
+    ![Formulario](Capturas/formulario.png)
 	•	Confirmación de envío del formulario
-    ![Confirmacion](Confirmacion.png)
+    ![Confirmacion](Capturas/Confirmacion.png)
 
 Autor
 
