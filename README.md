@@ -52,19 +52,19 @@ Flujo de datos: JSON → Modelo → Controlador → Vista → Usuario
 
 ### Listado de destinos
 
-![Listado](Capturas/Listado.png)
+<img src="Capturas/Listado.png" width="500">
 
 ### Detalle de un lugar
 
-![Detalle](Capturas/detalle.png)
+<img src="Capturas/detalle.png" width="500">
 
 ### Formulario de contacto
 
-![Formulario](Capturas/formulario.png)
+<img src="Capturas/formulario.png" width="500">
 
 ### Confirmación de envío
 
-![Confirmación](Capturas/Confirmacion.png)
+<img src="Capturas/Confirmacion.png" width="500">
 
 Autor
 
