@@ -41,16 +41,30 @@ php artisan key:generate
 
 Flujo de datos: JSON → Modelo → Controlador → Vista → Usuario
 
-Funcionalidades
+## Funcionalidades
 
-	•	Listado de destinos turísticos (Ruta de las Flores, Puerto de La Libertad, Volcán de Santa Ana, Lago de Coatepeque, Tour por el Centro Histórico de San Salvador)
-    ![Listado](Capturas/Listado.png)
-	•	Detalle de cada lugar (título, departamento, categoría, precio, descripción)
-    ![Detalle](Capturas/detalle.png)
-	•	Formulario de contacto para solicitar más información
-    ![Formulario](Capturas/formulario.png)
-	•	Confirmación de envío del formulario
-    ![Confirmacion](Capturas/Confirmacion.png)
+- Listado de destinos turísticos (Ruta de las Flores, Puerto de La Libertad, Volcán de Santa Ana, Lago de Coatepeque, Tour por el Centro Histórico de San Salvador)
+- Detalle de cada lugar (título, departamento, categoría, precio, descripción)
+- Formulario de contacto para solicitar más información
+- Confirmación de envío del formulario
+
+## Capturas de pantalla
+
+### Listado de destinos
+
+![Listado](Capturas/Listado.png)
+
+### Detalle de un lugar
+
+![Detalle](Capturas/detalle.png)
+
+### Formulario de contacto
+
+![Formulario](Capturas/formulario.png)
+
+### Confirmación de envío
+
+![Confirmación](Capturas/Confirmacion.png)
 
 Autor
 
