@@ -1,0 +1,47 @@
+[
+    {
+        "id":1,
+        "titulo": "Ruta de las FLores",
+        "departamento": "Sonsonate/Ahuachapan",
+        "categoria": "Pueblos y naturaleza",
+        "descripcion": "Recorrido por pueblos coloridos con murales, cafetales y artesanias",
+        "precio": 5.00,
+        "imagen": "ruta-flores.jpg"
+    },
+    {
+        "id":2,
+        "titulo": "Puerto de La Libertad",
+        "departamento": "La Libertad",
+        "categoria": "Playa",
+        "descripcion": "Playa popular para surf, gastronomia,atardeceres y vida nocturna",
+        "precio": 10.00,
+        "imagen": "puerto-libertad.jpg"
+    },
+    {
+        "id":3,
+        "titulo": "Volcan de Santa Ana",
+        "departamento": "Santa Ana",
+        "categoria": "Pueblos y naturaleza",
+        "descripcion": "Escala el volcan de Santa Ana, con impresionantes vistas y un lago de cráter",
+        "precio": 35.00,
+        "imagen": "volcan-santa-ana.jpg"
+    },
+    {
+        "id":4,
+        "titulo": "Lago de Coatepeque",
+        "departamento": "Santa Ana",
+        "categoria": "Pueblos y naturaleza",
+        "descripcion": "Disfruta de un lago de cráter con aguas turquesas y actividades acuáticas",
+        "precio": 15.00,
+        "imagen": "lago-coatepeque.jpg"
+    },
+    {
+        "id":5,
+        "titulo": "Tour por el Centro Histórico de San Salvador",
+        "departamento": "San Salvador",
+        "categoria": "Pueblos y naturaleza",
+        "descripcion": "Recorrido por todo el centro histórico de San Salvador, con sus edificios coloniales, plazas y mercados",
+        "precio": 20.00,
+        "imagen": "ruta-flores.jpg"
+    }
+]
